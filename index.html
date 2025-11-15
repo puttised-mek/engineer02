@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>เปรียบเทียบบทบาทหน้าที่</title>
+    <!-- โหลด Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- โหลดฟอนต์ Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* ใช้ฟอนต์ Sarabun สำหรับภาษาไทย และ Inter เป็น fallback */
+        body {
+            font-family: 'Sarabun', 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 p-6 sm:p-12">
+
+    <div class="max-w-6xl mx-auto">
+        <!-- ส่วนหัวเรื่อง -->
+        <header class="text-center mb-10">
+            <h1 class="text-3xl sm:text-4xl font-bold text-slate-800">เปรียบเทียบบทบาทหน้าที่</h1>
+            <h2 class="text-2xl sm:text-3xl font-semibold text-slate-600 mt-2">ผู้ควบคุมงาน vs คณะกรรมการตรวจการจ้าง</h2>
+        </header>
+
+        <!-- ส่วนเนื้อหาเปรียบเทียบ -->
+        <div class="space-y-6">
+
+            <!-- รายการที่ 1: บทบาทหลัก -->
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                <h3 class="p-4 sm:p-5 bg-slate-100 text-xl font-bold text-slate-700">บทบาทหลัก</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-px bg-slate-200">
+                    <div class="p-4 sm:p-6 bg-blue-50">
+                        <h4 class="text-lg font-semibold text-blue-800">👷‍♂️ วิศวกร (ผู้ควบคุมงาน)</h4>
+                        <p class="mt-2 text-blue-900 text-lg">ผู้แทนด้านเทคนิค (ตาและหู) ประจำหน้างาน</p>
+                    </div>
+                    <div class="p-4 sm:p-6 bg-teal-50">
+                        <h4 class="text-lg font-semibold text-teal-800">✍️ คณะกรรมการตรวจการจ้าง</h4>
+                        <p class="mt-2 text-teal-900 text-lg">ผู้แทนด้านสัญญาและนิตินัย (ผู้ตรวจรับ)</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- รายการที่ 2: ความรับผิดชอบหลัก -->
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                <h3 class="p-4 sm:p-5 bg-slate-100 text-xl font-bold text-slate-700">ความรับผิดชอบหลัก</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-px bg-slate-200">
+                    <div class="p-4 sm:p-6 bg-blue-50">
+                        <h4 class="text-lg font-semibold text-blue-800">👷‍♂️ วิศวกร (ผู้ควบคุมงาน)</h4>
+                        <p class="mt-2 text-blue-900 text-lg">📋 "คุมงาน" (Control)</p>
+                    </div>
+                    <div class="p-4 sm:p-6 bg-teal-50">
+                        <h4 class="text-lg font-semibold text-teal-800">✍️ คณะกรรมการตรวจการจ้าง</h4>
+                        <p class="mt-2 text-teal-900 text-lg">✅ "ตรวจรับงาน" (Inspect & Accept)</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- รายการที่ 3: ก่อนเริ่มก่อสร้าง -->
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                <h3 class="p-4 sm:p-5 bg-slate-100 text-xl font-bold text-slate-700">1. ก่อนเริ่มก่อสร้าง</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-px bg-slate-200">
+                    <div class="p-4 sm:p-6 bg-blue-50">
+                        <h4 class="text-lg font-semibold text-blue-800">👷‍♂️ วิศวกร (ผู้ควบคุมงาน)</h4>
+                        <ul class="mt-2 text-blue-900 list-disc list-inside space-y-1 text-lg">
+                            <li>🧐 ศึกษาแบบ, สัญญา, Specifications (มยผ.)</li>
+                            <li>🗓️ อนุมัติแผนงาน (Schedule)</li>
+                            <li>🧱 อนุมัติวัสดุ (Material Submittals)</li>
+                        </ul>
+                    </div>
+                    <div class="p-4 sm:p-6 bg-teal-50">
+                        <h4 class="text-lg font-semibold text-teal-800">✍️ คณะกรรมการตรวจการจ้าง</h4>
+                        <ul class="mt-2 text-teal-900 list-disc list-inside space-y-1 text-lg">
+                            <li>📜 รับทราบคำสั่งแต่งตั้ง</li>
+                            <li>📄 รับทราบรายละเอียดสัญญาจ้าง</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- รายการที่ 4: ระหว่างก่อสร้าง -->
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                <h3 class="p-4 sm:p-5 bg-slate-100 text-xl font-bold text-slate-700">2. ระหว่างก่อสร้าง</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-px bg-slate-200">
+                    <div class="p-4 sm:p-6 bg-blue-50">
+                        <h4 class="text-lg font-semibold text-blue-800">👷‍♂️ วิศวกร (ผู้ควบคุมงาน)</h4>
+                        <ul class="mt-2 text-blue-900 list-disc list-inside space-y-1 text-lg">
+                            <li>🏗️ ควบคุมการทำงานรายวัน (Daily Control)</li>
+                            <li>📦 ตรวจสอบวัสดุหน้างาน</li>
+                            <li>🚫 สั่งหยุด/แก้ไข เมื่องานไม่ถูกต้อง</li>
+                            <li>📝 จัดทำรายงานประจำวัน (Daily Report)</li>
+                        </ul>
+                    </div>
+                    <div class="p-4 sm:p-6 bg-teal-50">
+                        <h4 class="text-lg font-semibold text-teal-800">✍️ คณะกรรมการตรวจการจ้าง</h4>
+                        <ul class="mt-2 text-teal-900 list-disc list-inside space-y-1 text-lg">
+                            <li>📥 **รับรายงานจากผู้ควบคุมงาน** (สำคัญ)</li>
+                            <li>🕵️‍♂️ ลงพื้นที่ตรวจสอบ (Verify) ตามรายงาน</li>
+                            <li>⏳ พิจารณาปัญหาเชิงสัญญา (เช่น ขอต่อเวลา)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- รายการที่ 5: เมื่อผู้รับจ้างส่งงวดงาน -->
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                <h3 class="p-4 sm:p-5 bg-slate-100 text-xl font-bold text-slate-700">3. เมื่อผู้รับจ้างส่งงวดงาน</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-px bg-slate-200">
+                    <div class="p-4 sm:p-6 bg-blue-50">
+                        <h4 class="text-lg font-semibold text-blue-800">👷‍♂️ วิศวกร (ผู้ควบคุมงาน)</h4>
+                        <ul class="mt-2 text-blue-900 list-disc list-inside space-y-1 text-lg">
+                            <li>📐 ตรวจวัดปริมาณและคุณภาพ (ขั้นที่ 1)</li>
+                            <li>👍 **รับรองผลงาน** เพื่อเสนอคณะกรรมการฯ</li>
+                        </ul>
+                    </div>
+                    <div class="p-4 sm:p-6 bg-teal-50">
+                        <h4 class="text-lg font-semibold text-teal-800">✍️ คณะกรรมการตรวจการจ้าง</h4>
+                        <ul class="mt-2 text-teal-900 list-disc list-inside space-y-1 text-lg">
+                            <li>🗣️ ประชุมพิจารณารายงานฯ</li>
+                            <li>🚶‍♂️ นัดหมายลงพื้นที่ตรวจสอบ (Site Inspection)</li>
+                            <li>🖋️ **ลงนาม "ตรวจรับ" หรือ "ไม่รับ" งาน**</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- รายการที่ 6: สิ้นสุดโครงการ -->
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                <h3 class="p-4 sm:p-5 bg-slate-100 text-xl font-bold text-slate-700">4. สิ้นสุดโครงการ</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-px bg-slate-200">
+                    <div class="p-4 sm:p-6 bg-blue-50">
+                        <h4 class="text-lg font-semibold text-blue-800">👷‍♂️ วิศวกร (ผู้ควบคุมงาน)</h4>
+                        <ul class="mt-2 text-blue-900 list-disc list-inside space-y-1 text-lg">
+                            <li>📌 จัดทำรายการแก้ไข (Punch List)</li>
+                            <li>🗺️ ตรวจสอบแบบก่อสร้างจริง (As-Built)</li>
+                            <li>📤 รายงานเสนอตรวจรับงวดสุดท้าย</li>
+                        </ul>
+                    </div>
+                    <div class="p-4 sm:p-6 bg-teal-50">
+                        <h4 class="text-lg font-semibold text-teal-800">✍️ คณะกรรมการตรวจการจ้าง</h4>
+                        <ul class="mt-2 text-teal-900 list-disc list-inside space-y-1 text-lg">
+                            <li>💯 ตรวจรับงานงวดสุดท้าย (สมบูรณ์ 100%)</li>
+                            <li>🗂️ รับมอบ As-Built และเอกสารประกัน</li>
+                            <li>🛡️ เริ่มนับระยะเวลาประกันผลงาน (Warranty)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- รายการที่ 7: ระเบียบ/ข้อบังคับหลัก -->
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                <h3 class="p-4 sm:p-5 bg-slate-100 text-xl font-bold text-slate-700">ระเบียบ/ข้อบังคับหลัก</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-px bg-slate-200">
+                    <div class="p-4 sm:p-6 bg-blue-50">
+                        <h4 class="text-lg font-semibold text-blue-800">👷‍♂️ วิศวกร (ผู้ควบคุมงาน)</h4>
+                        <ul class="mt-2 text-blue-900 list-disc list-inside space-y-1 text-lg">
+                            <li>⚖️ พ.ร.บ. การจัดซื้อจัดจ้างฯ พ.ศ. 2560</li>
+                            <li>📖 **ระเบียบกระทรวงการคลังฯ 2560 (ข้อ 176)**</li>
+                            <li>📄 สัญญาจ้างก่อสร้าง</li>
+                            <li>📐 มาตรฐานทางวิศวกรรม (เช่น มยผ., วสท.)</li>
+                            <li>📘 คู่มือปฏิบัติงาน (ของหน่วยงาน)</li>
+                        </ul>
+                    </div>
+                    <div class="p-4 sm:p-6 bg-teal-50">
+                        <h4 class="text-lg font-semibold text-teal-800">✍️ คณะกรรมการตรวจการจ้าง</h4>
+                        <ul class="mt-2 text-teal-900 list-disc list-inside space-y-1 text-lg">
+                            <li>⚖️ พ.ร.บ. การจัดซื้อจัดจ้างฯ พ.ศ. 2560</li>
+                            <li>📖 **ระเบียบกระทรวงการคลังฯ 2560 (ข้อ 175)**</li>
+                            <li>📄 สัญญาจ้างก่อสร้าง</li>
+                            <li>📑 (อาศัยรายงานของผู้ควบคุมงานเป็นหลัก)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- รายการที่ 8: ผลลัพธ์หลัก (Key Outcome) -->
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                <h3 class="p-4 sm:p-5 bg-slate-100 text-xl font-bold text-slate-700">ผลลัพธ์หลัก (Key Outcome)</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-px bg-slate-200">
+                    <div class="p-4 sm:p-6 bg-blue-50">
+                        <h4 class="text-lg font-semibold text-blue-800">👷‍♂️ วิศวกร (ผู้ควบคุมงาน)</h4>
+                        <p class="mt-2 text-blue-900 text-lg">รายงานข้อเท็จจริง (Report)</p>
+                    </div>
+                    <div class="p-4 sm:p-6 bg-teal-50">
+                        <h4 class="text-lg font-semibold text-teal-800">✍️ คณะกรรมการตรวจการจ้าง</h4>
+                        <p class="mt-2 text-teal-900 text-lg">การตัดสินใจ (Accept / Reject)</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
